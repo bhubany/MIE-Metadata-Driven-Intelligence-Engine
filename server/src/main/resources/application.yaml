@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: chat
+
+# Generic AI platform (intelligence module). Secrets come from the environment, see .env.example.
+intelligence:
+  llm:
+    api-key: ${LLM_API_KEY:}
+    model: ${LLM_MODEL:}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw compile:*)",
+      "Bash(./mvnw test:*)",
+      "Bash(./mvnw -q test:*)",
+      "Bash(./mvnw -B test:*)",
+      "Bash(./mvnw verify:*)",
+      "Bash(./mvnw package:*)",
+      "Bash(./mvnw dependency:tree:*)",
+      "Bash(./mvnw spring-boot:run:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git branch:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./src/main/resources/application-local.*)"
+    ]
+  }
+}
